@@ -1,0 +1,1 @@
+abstract concept  ལྟ་ཚུལ་སྙིང་བསྡུས།
