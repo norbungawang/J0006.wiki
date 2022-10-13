@@ -19,3 +19,11 @@ alternative ཐབས་ལམ། ཐབས་གཞན གདམ་ཀ་གཞ
 feedback བཟང་ངན་གྱི་ཡ་ལན། ᪠᫐ᩏ་ᩏ᪄་᪠᫙་᪠རྗོད་པ།
 an isolated word ཚིག་རྐྱང་པ་གཅིག
 non-verbal signal ངག་མེད་བརྡ།ལྐུགས་བརྡ།
+
+communicate གླེང་མོལ་བྱེད་པ། མཁོ་སྤྲོད་བྱེད་པ།
+carry out ལག་ལེན་དུ་བསྟར་བ།
+carry on མུ་མཐུད་པ། 
+set off འགོ་འཛུགས་པ། ཆས་པ།
+set out ཐོན་པ།
+get in touch with འབྲེལ་བ་བྱེད་པ། 
+hold up  ནར་འགྱངས་བྱེད་པ། འདེགས་པ།
